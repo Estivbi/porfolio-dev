@@ -261,6 +261,7 @@
           "Python",
           "LangGraph",
           "Gemini 2.5",
+          "Vertex AI",
           "FastAPI",
           "Celery",
           "Redis",
@@ -275,7 +276,8 @@
         "period": "May 2026 – present. Private repository.",
         "points": [
           "Eight agents are in production: news, dev briefing, blogs (Stibios, Victoria and Pádel), leads, trends and the MadRing scraper.",
-          "They run on GitHub Actions, with cron and manual runs, with no server of my own."
+          "They run on GitHub Actions, with cron and manual runs, with no server of my own.",
+          "The agents call Gemini directly or through Vertex AI, which is what the API uses when deployed to Cloud Run: IAM authentication instead of stored keys."
         ],
         "repo": ""
       },
@@ -293,6 +295,7 @@
           "Supabase",
           "Google ADK",
           "MCP",
+          "Vertex AI",
           "Cloud Run"
         ],
         "image": "stibios-oficina-3d.png",
@@ -302,7 +305,7 @@
         "points": [
           "Privacy by design: it never stores prompts or answers, the input contract is closed and the data is protected with RLS in Supabase.",
           "Per-branch collision traffic light, a handoff panel between Antigravity and Claude and an MCP bridge so agents can ask each other.",
-          "Operations assistant with Google ADK, OpenTelemetry traces and the API deployed on Cloud Run.",
+          "Operations assistant built with Google ADK on Vertex AI (Gemini): it runs on Cloud Run with IAM authentication, no static API keys, and is evaluated in CI without spending tokens, checking that it leaks no secrets. OpenTelemetry traces.",
           "Built with TDD: every ticket starts with its spec and failing tests."
         ]
       },
