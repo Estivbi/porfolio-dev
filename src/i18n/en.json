@@ -119,19 +119,23 @@
         "role": "Lead Frontend and Full Stack Developer",
         "period": "Jan 2026 – present",
         "points": [
-          "Full modernization of the interface of a DMS with more than 25 years on the market, using JavaScript and Figma design.",
-          "Architecture analysis to renew the corporate portal and leadership of the migration to WordPress to integrate the blog and SEO.",
-          "Led the development from scratch of a RESTful API portal, with endpoints documented in YAML.",
-          "Refactored legacy ColdFusion code to an MVC architecture and optimized SQL queries to cut response times.",
-          "Worked with Jira, version control and technical documentation in Confluence."
+          "Led the full modernisation of the interface of a DMS that has been on the market for over 25 years. Migrated the corporate site and the blog to WordPress, with a custom theme and custom PHP plugins. SEO, GEO and LLMO adapted.",
+          "Designed and built the DMS's AI integration API end to end (Vertex AI and Gemini APIs).",
+          "Architecture of iScan: AI extraction of the data on a delivery note from a photo, ready to review in the DMS.",
+          "API integration with voice agent providers: answering calls, checking repair status and collecting sales requests.",
+          "Orchestration of AI agents built into the team's Jira workflow.",
+          "Frontend and backend with JavaScript, ColdFusion and jQuery. SQL query optimisation (MySQL), database maintenance and new tables.",
+          "Agile methodology with Jira, SVN and Confluence."
         ],
         "tags": [
           "JavaScript",
-          "REST APIs",
           "ColdFusion",
-          "SQL",
+          "jQuery",
           "WordPress",
-          "Figma"
+          "PHP",
+          "Vertex AI",
+          "Gemini API",
+          "MySQL"
         ],
         "image": "",
         "imageAlt": ""
@@ -158,33 +162,39 @@
         "role": "Co-founder and Full Stack Developer",
         "period": "Apr 2025 – present",
         "points": [
-          "Designed and built from scratch the website of an independent fashion magazine, aligned with its editorial identity.",
-          "SEO-optimized structure and a custom content manager so the editorial team can update the site on their own.",
-          "Ongoing maintenance, visual tweaks and technical support."
+          "Designed and built from scratch the web platform of an independent inclusive fashion magazine, in production and continuously maintained.",
+          "Architecture with Astro (SSR + ISR) and React on Vercel, with Sanity as the content backend: 10 content types and a custom Sanity Studio for the editorial team.",
+          "Technical SEO and SEO for AI search (GEO): JSON-LD, sitemap, canonicals, robots.txt and llms.txt. Google Search Console analysis to prioritise content and rewrite titles.",
+          "A Blog Agent built into Stibios Agent Platform that publishes content to Sanity automatically."
         ],
         "tags": [
           "Astro",
           "React",
           "Sanity",
-          "SEO"
+          "Radix UI",
+          "SEO",
+          "GEO",
+          "JSON-LD"
         ],
         "image": "revista-victoria.jpg",
         "imageAlt": "Revista Victoria home page on desktop: the “Revista Victoria” headline over an editorial photograph and a link to the issues."
       },
       {
         "company": "Indra",
-        "role": "Full Stack Developer",
-        "period": "Sep 2025 – 2026",
+        "role": "Full Stack Developer · BBVA client project",
+        "period": "Sep 2025 – Jan 2026",
         "points": [
-          "Improvements to the frontend (JavaScript) and backend (PHP) of a monitoring system, optimizing interfaces and data loading.",
-          "Automated and functional tests to validate each change before deployment.",
-          "Collaboration in DevOps environments with development, test and production virtual machines."
+          "Built features in the frontend (JavaScript, HTML, CSS) and backend (PHP) of BBVA's internal monitoring system. Redesigned the whole interface to make it more modern and effective.",
+          "Unit and functional tests before each deployment and API design with PHP, using hexagonal architecture and SOLID principles.",
+          "DevOps: development, test and production virtual machines, Bhom and Helix, on Linux, Windows and AWS (EC2, S3)."
         ],
         "tags": [
           "JavaScript",
           "PHP",
+          "SOLID",
           "Testing",
-          "DevOps"
+          "DevOps",
+          "AWS"
         ],
         "image": "",
         "imageAlt": ""
@@ -194,14 +204,18 @@
         "role": "Full Stack Developer",
         "period": "Nov 2023 – Jun 2025",
         "points": [
-          "Worked closely with the product team to turn user needs into features.",
-          "Built Me Asesoran Rentas, backend and frontend: integration with the Spanish government API and authentication system, and validation and submission of tax returns by tax advisors."
+          "Full stack development of the main platform, used by thousands of people.",
+          "Me Asesoran Rentas: integration with the Spanish Government's API and authentication (Cl@ve) to file tax returns, including the Stripe integration."
         ],
         "tags": [
-          "Next.js",
+          "React",
           "React Native",
-          "Tailwind",
-          "AEAT API"
+          "TypeScript",
+          "Node.js",
+          "PostgreSQL",
+          "AWS",
+          "TypeORM",
+          "Stripe"
         ],
         "image": "me-asesoran.png",
         "imageAlt": "Me Asesoran Rentas screen: the “Tax data” step, to connect with the tax agency using Cl@ve PIN."
@@ -236,7 +250,8 @@
         "points": [
           "A proxy with a 25 s cache, single-flight and staggered requests keeps within the OpenF1 rate limits however much traffic there is.",
           "The schedule is rendered on the server so search engines and AI assistants can read it without running JavaScript."
-        ]
+        ],
+        "repo": ""
       },
       {
         "name": "Stibios Agent Platform",
@@ -246,6 +261,7 @@
           "Python",
           "LangGraph",
           "Gemini 2.5",
+          "Vertex AI",
           "FastAPI",
           "Celery",
           "Redis",
@@ -260,12 +276,153 @@
         "period": "May 2026 – present. Private repository.",
         "points": [
           "Eight agents are in production: news, dev briefing, blogs (Stibios, Victoria and Pádel), leads, trends and the MadRing scraper.",
-          "They run on GitHub Actions, with cron and manual runs, with no server of my own."
+          "They run on GitHub Actions, with cron and manual runs, with no server of my own.",
+          "The agents call Gemini directly or through Vertex AI, which is what the API uses when deployed to Cloud Run: IAM authentication instead of stored keys."
+        ],
+        "repo": ""
+      },
+      {
+        "name": "Stibios Agents · Virtual Office",
+        "url": "",
+        "repo": "",
+        "text": "Live observability for AI agents and sessions (Claude Code, Antigravity and custom tools), with a 2D and 3D view, an installable PWA and Telegram alerts. It shows at a glance which sessions are working, which share a branch and which are waiting for my approval.",
+        "tags": [
+          "Python",
+          "FastAPI",
+          "Next.js",
+          "TypeScript",
+          "Three.js",
+          "Supabase",
+          "Google ADK",
+          "MCP",
+          "Vertex AI",
+          "Cloud Run"
+        ],
+        "image": "stibios-oficina-3d.png",
+        "imageAlt": "Stibios Agents 3D office: a private office, a meeting room and Antigravity and Claude Code desks with agents sitting at them.",
+        "role": "Full design and development: product, API, database, 2D/3D interface and deployment.",
+        "period": "December 2026. Private repository.",
+        "points": [
+          "Privacy by design: it never stores prompts or answers, the input contract is closed and the data is protected with RLS in Supabase.",
+          "Per-branch collision traffic light, a handoff panel between Antigravity and Claude and an MCP bridge so agents can ask each other.",
+          "Operations assistant built with Google ADK on Vertex AI (Gemini): it runs on Cloud Run with IAM authentication, no static API keys, and is evaluated in CI without spending tokens, checking that it leaks no secrets. OpenTelemetry traces.",
+          "Built with TDD: every ticket starts with its spec and failing tests."
+        ]
+      },
+      {
+        "name": "stibios-kit",
+        "url": "",
+        "repo": "https://github.com/Estivbi/stibios-kit",
+        "text": "An open source kit for working with AI agents that installs in any repository in a minute: a shared AGENTS.md contract, a spec → test → code flow with human control, and verifiers that review each ticket with a clean context. It works with Claude Code, Codex, Antigravity and any tool that reads AGENTS.md.",
+        "tags": [
+          "Bash",
+          "AGENTS.md",
+          "Claude Code",
+          "Codex",
+          "Antigravity",
+          "GitHub Actions"
+        ],
+        "image": "stibios-kit.png",
+        "imageAlt": "stibios-kit card with the install command and the files it adds to the repository.",
+        "role": "Design, scripts, documentation and CI. MIT license.",
+        "period": "December 2026. Open source.",
+        "points": [
+          "Verifiers are read-only, and a hook enforces that rule, not just the prompt.",
+          "No service, no account and no telemetry: everything is versioned text files in your own repo."
+        ]
+      },
+      {
+        "name": "stibios-rust",
+        "url": "",
+        "repo": "https://github.com/Estivbi/stibios-rust",
+        "text": "Two command-line tools in Rust, built by following the full aprenderust.dev programme: agent-replay, a TUI to review AI agent sessions with filters, an event inspector and metrics, and stibios-init, the cross-platform installer for stibios-kit.",
+        "tags": [
+          "Rust",
+          "Ratatui",
+          "clap",
+          "GitHub Actions"
+        ],
+        "image": "stibios-rust.png",
+        "imageAlt": "stibios-rust card with agent-replay output: a timeline of tool calls with their duration.",
+        "role": "Full design and development. MIT or Apache-2.0 license.",
+        "period": "December 2026. Open source.",
+        "points": [
+          "Unit and integration tests with cargo test, CI on GitHub Actions and prebuilt binaries for Linux, macOS and Windows."
+        ]
+      },
+      {
+        "name": "Vision Board",
+        "url": "https://vision-board-psi-nine.vercel.app",
+        "repo": "https://github.com/Estivbi/vision-board",
+        "text": "A free vision board maker with no sign-up: build one, customise it and download it as a phone wallpaper, with a visual 12-month planner. Photos never leave the device.",
+        "tags": [
+          "Astro",
+          "React",
+          "TypeScript",
+          "Konva",
+          "Tailwind",
+          "Vitest",
+          "Playwright",
+          "Vercel"
+        ],
+        "image": "visionboard.png",
+        "imageAlt": "Vision Board home page: headline, editorial template and a phone mockup with the board.",
+        "role": "Product, design, frontend, SEO and deployment.",
+        "period": "December 2026.",
+        "points": [
+          "Images are processed and stored in the browser (IndexedDB) and the EXIF data is stripped on export.",
+          "A canvas editor and an accessible drag-and-drop planner that also works with the keyboard."
+        ]
+      },
+      {
+        "name": "finanzas",
+        "url": "",
+        "repo": "https://github.com/Estivbi/finanzas",
+        "text": "A 100% local, private personal finance tool: it imports BBVA, Revolut and Trade Republic statements, calculates the monthly free margin, detects recurring payments and projects savings goals with explainable suggestions.",
+        "tags": [
+          "Rust",
+          "axum",
+          "SQLite",
+          "React",
+          "TypeScript"
+        ],
+        "image": "finanzas.png",
+        "imageAlt": "finanzas card: the command to start the local server and its privacy guarantees.",
+        "role": "Full design and development. MIT license.",
+        "period": "December 2026. Open source.",
+        "points": [
+          "Rust backend and React frontend embedded in a single binary that only listens on 127.0.0.1.",
+          "Money as integer cents, duplicate-free imports and an automated anti-leak test.",
+          "Developed only with synthetic data."
+        ]
+      },
+      {
+        "name": "Online Secret Santa",
+        "url": "https://sorteo-amigo-invisible.vercel.app",
+        "repo": "https://github.com/Estivbi/sorteo-amigo-invisible",
+        "text": "A free Secret Santa draw with no sign-up: each participant gets an email saying who they have, with the budget, the date and a private link to edit their wish list. Emails are never stored.",
+        "tags": [
+          "Astro",
+          "TypeScript",
+          "Tailwind",
+          "Resend",
+          "Upstash Redis",
+          "Cloudflare Turnstile",
+          "Vercel"
+        ],
+        "image": "amigo-invisible.png",
+        "imageAlt": "Online Secret Santa home page: headline and a gift with a red bow.",
+        "role": "Product, design, frontend, backend and deployment.",
+        "period": "December 2026.",
+        "points": [
+          "Abuse protection: per-IP and per-recipient limits using HMAC fingerprints, Turnstile and strict form validation.",
+          "Telegram alerts carry only numbers, never names or emails."
         ]
       }
     ],
     "intro": "These are my own projects: I design, build and maintain them end to end.",
-    "private": "Private repository"
+    "private": "Private repository",
+    "code": "View code"
   },
   "contact": {
     "title": "Next stop: your project.",
