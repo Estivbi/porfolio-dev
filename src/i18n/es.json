@@ -119,19 +119,23 @@
         "role": "Lead Frontend y Full Stack Developer",
         "period": "ene. 2026 – presente",
         "points": [
-          "Modernización integral de la interfaz de un DMS con más de 25 años en el mercado, con JavaScript y diseño en Figma.",
-          "Análisis de la arquitectura para renovar el portal corporativo y liderazgo de la migración a WordPress para integrar el blog y el SEO.",
-          "Liderazgo del desarrollo desde cero de un portal de APIs RESTful, con los endpoints documentados en YAML.",
-          "Refactorización de código legacy en ColdFusion hacia una arquitectura MVC y optimización de consultas SQL para reducir tiempos de respuesta.",
-          "Trabajo con Jira, control de versiones y documentación técnica en Confluence."
+          "Liderazgo de la modernización integral de la interfaz de un DMS con más de 25 años en el mercado. Migración de la web corporativa y del blog a WordPress, con plantilla personalizada y plugins PHP a medida. SEO, GEO y LLMO adaptados.",
+          "Diseño y desarrollo completo de la API de integración de IA del DMS (Vertex AI y APIs de Gemini).",
+          "Arquitectura de iScan: extracción con IA de los datos de un albarán a partir de una foto, listos para revisar en el DMS.",
+          "Integración vía API con proveedores de agentes de voz: atención de llamadas, consulta del estado de reparaciones y recogida de solicitudes comerciales.",
+          "Orquestación de agentes de IA integrada en el flujo de trabajo del equipo con Jira.",
+          "Frontend y backend con JavaScript, ColdFusion y jQuery. Optimización de consultas SQL (MySQL), mantenimiento de la base de datos y creación de nuevas tablas.",
+          "Metodologías ágiles con Jira, SVN y Confluence."
         ],
         "tags": [
           "JavaScript",
-          "APIs REST",
           "ColdFusion",
-          "SQL",
+          "jQuery",
           "WordPress",
-          "Figma"
+          "PHP",
+          "Vertex AI",
+          "Gemini API",
+          "MySQL"
         ],
         "image": "",
         "imageAlt": ""
@@ -158,33 +162,39 @@
         "role": "Cofundadora y Full Stack Developer",
         "period": "abr. 2025 – presente",
         "points": [
-          "Diseño y desarrollo desde cero de la web de una revista de moda independiente, alineada con su identidad editorial.",
-          "Estructura optimizada para SEO y un gestor de contenidos a medida para que la redacción actualice el sitio sin ayuda.",
-          "Mantenimiento continuo, ajustes visuales y soporte técnico."
+          "Diseño y desarrollo desde cero de la plataforma web de una revista de moda inclusiva independiente, en producción y con mantenimiento continuo.",
+          "Arquitectura con Astro (SSR + ISR) y React en Vercel, y Sanity como backend de contenidos: 10 tipos de contenido y un Sanity Studio a medida para el equipo editorial.",
+          "SEO técnico y para buscadores de IA (GEO): JSON-LD, sitemap, canonicals, robots.txt y llms.txt. Análisis de Google Search Console para priorizar contenido y reescribir títulos.",
+          "Blog Agent integrado en Stibios Agent Platform que publica contenido en Sanity de forma automatizada."
         ],
         "tags": [
           "Astro",
           "React",
           "Sanity",
-          "SEO"
+          "Radix UI",
+          "SEO",
+          "GEO",
+          "JSON-LD"
         ],
         "image": "revista-victoria.jpg",
         "imageAlt": "Portada de Revista Victoria en escritorio: titular «Revista Victoria» sobre una fotografía editorial y acceso a las ediciones."
       },
       {
         "company": "Indra",
-        "role": "Desarrolladora Full Stack",
-        "period": "sep. 2025 – 2026",
+        "role": "Desarrolladora Full Stack · proyecto cliente BBVA",
+        "period": "sep. 2025 – ene. 2026",
         "points": [
-          "Mejoras en el frontend (JavaScript) y el backend (PHP) de un sistema de monitorización, optimizando interfaces y procesos de carga de datos.",
-          "Tests automáticos y funcionales para validar cada novedad antes del despliegue.",
-          "Colaboración en entornos DevOps con máquinas virtuales de desarrollo, pruebas y producción."
+          "Desarrollo de funcionalidades en el frontend (JavaScript, HTML, CSS) y el backend (PHP) del sistema de monitorización interna de BBVA. Rediseño completo de la interfaz para hacerla más moderna y eficaz.",
+          "Tests unitarios y funcionales antes del despliegue y diseño de APIs con PHP, con arquitectura hexagonal y principios SOLID.",
+          "DevOps: máquinas virtuales de desarrollo, pruebas y producción, Bhom y Helix, sobre Linux, Windows y AWS (EC2, S3)."
         ],
         "tags": [
           "JavaScript",
           "PHP",
+          "SOLID",
           "Testing",
-          "DevOps"
+          "DevOps",
+          "AWS"
         ],
         "image": "",
         "imageAlt": ""
@@ -194,14 +204,18 @@
         "role": "Desarrolladora Full Stack",
         "period": "nov. 2023 – jun. 2025",
         "points": [
-          "Trabajo cercano con el equipo de producto para convertir necesidades de usuarios en funcionalidades.",
-          "Desarrollo de Me Asesoran Rentas, backend y frontend: integración con la API y el sistema de autenticación del gobierno de España, y validación y envío de declaraciones por parte de asesores fiscales."
+          "Desarrollo full stack de la plataforma principal, con impacto en miles de usuarios.",
+          "Me Asesoran Rentas: integración con la API y la autenticación del Gobierno de España (Cl@ve) para presentar declaraciones fiscales, incluida la integración con Stripe."
         ],
         "tags": [
-          "Next.js",
+          "React",
           "React Native",
-          "Tailwind",
-          "API AEAT"
+          "TypeScript",
+          "Node.js",
+          "PostgreSQL",
+          "AWS",
+          "TypeORM",
+          "Stripe"
         ],
         "image": "me-asesoran.png",
         "imageAlt": "Pantalla de Me Asesoran Rentas: el paso «Datos fiscales», para conectar con la Agencia Tributaria mediante Cl@ve PIN."
@@ -236,7 +250,8 @@
         "points": [
           "Un proxy con caché de 25 s, single-flight y peticiones escalonadas mantiene los límites de OpenF1 por mucho tráfico que haya.",
           "La agenda se renderiza en servidor para que buscadores y asistentes de IA la lean sin ejecutar JavaScript."
-        ]
+        ],
+        "repo": ""
       },
       {
         "name": "Stibios Agent Platform",
@@ -261,11 +276,150 @@
         "points": [
           "Hay ocho agentes en producción: noticias, briefing de desarrollo, blogs (Stibios, Victoria y Pádel), leads, tendencias y el scraper de MadRing.",
           "Se ejecutan en GitHub Actions, con cron y ejecución manual, sin servidor propio."
+        ],
+        "repo": ""
+      },
+      {
+        "name": "Stibios Agents · Oficina Virtual",
+        "url": "",
+        "repo": "",
+        "text": "Observabilidad en vivo para agentes y sesiones de IA (Claude Code, Antigravity y herramientas propias), con vista 2D y 3D, PWA instalable y avisos por Telegram. Muestra de un vistazo qué sesiones trabajan, cuáles comparten rama y cuáles esperan mi aprobación.",
+        "tags": [
+          "Python",
+          "FastAPI",
+          "Next.js",
+          "TypeScript",
+          "Three.js",
+          "Supabase",
+          "Google ADK",
+          "MCP",
+          "Cloud Run"
+        ],
+        "image": "stibios-oficina-3d.png",
+        "imageAlt": "Oficina 3D de Stibios Agents: despacho, sala de juntas y mesas de Antigravity y Claude Code con los agentes sentados.",
+        "role": "Diseño y desarrollo completos: producto, API, base de datos, interfaz 2D/3D y despliegue.",
+        "period": "Diciembre 2026. Repositorio privado.",
+        "points": [
+          "Privacidad por diseño: nunca guarda prompts ni respuestas, el contrato de entrada es cerrado y los datos se protegen con RLS en Supabase.",
+          "Semáforo anti-colisiones por rama, panel de relevos entre Antigravity y Claude y un puente MCP para que unos agentes consulten a otros.",
+          "Asistente operativo con Google ADK, trazas con OpenTelemetry y despliegue de la API en Cloud Run.",
+          "Hecho con TDD: cada ticket empieza con su especificación y los tests en rojo."
+        ]
+      },
+      {
+        "name": "stibios-kit",
+        "url": "",
+        "repo": "https://github.com/Estivbi/stibios-kit",
+        "text": "Kit de código abierto para trabajar con agentes de IA que se instala en cualquier repositorio en un minuto: contrato común en AGENTS.md, flujo spec → test → código con control humano y verificadores que revisan cada ticket con contexto limpio. Funciona con Claude Code, Codex, Antigravity y cualquier herramienta que lea AGENTS.md.",
+        "tags": [
+          "Bash",
+          "AGENTS.md",
+          "Claude Code",
+          "Codex",
+          "Antigravity",
+          "GitHub Actions"
+        ],
+        "image": "stibios-kit.png",
+        "imageAlt": "Tarjeta de stibios-kit con el comando de instalación y los archivos que añade al repositorio.",
+        "role": "Diseño, scripts, documentación y CI. Licencia MIT.",
+        "period": "Diciembre 2026. Código abierto.",
+        "points": [
+          "Los verificadores son de solo lectura y esa regla la impone un hook, no solo el prompt.",
+          "Sin servicio, sin cuenta y sin telemetría: todo son archivos de texto versionados en el propio repo."
+        ]
+      },
+      {
+        "name": "stibios-rust",
+        "url": "",
+        "repo": "https://github.com/Estivbi/stibios-rust",
+        "text": "Dos herramientas de línea de comandos en Rust, hechas siguiendo el programa completo de aprenderust.dev: agent-replay, una TUI para revisar sesiones de agentes de IA con filtros, inspector de eventos y métricas, y stibios-init, el instalador multiplataforma de stibios-kit.",
+        "tags": [
+          "Rust",
+          "Ratatui",
+          "clap",
+          "GitHub Actions"
+        ],
+        "image": "stibios-rust.png",
+        "imageAlt": "Tarjeta de stibios-rust con la salida de agent-replay: línea de tiempo de llamadas a herramientas con su duración.",
+        "role": "Diseño y desarrollo completos. Licencia MIT o Apache-2.0.",
+        "period": "Diciembre 2026. Código abierto.",
+        "points": [
+          "Tests unitarios y de integración con cargo test, CI en GitHub Actions y binarios precompilados para Linux, macOS y Windows."
+        ]
+      },
+      {
+        "name": "Vision Board",
+        "url": "https://vision-board-psi-nine.vercel.app",
+        "repo": "https://github.com/Estivbi/vision-board",
+        "text": "Web gratuita y sin registro para crear un vision board, personalizarlo y descargarlo como fondo de pantalla del móvil, con un planificador visual de 12 meses. Las fotos nunca salen del dispositivo.",
+        "tags": [
+          "Astro",
+          "React",
+          "TypeScript",
+          "Konva",
+          "Tailwind",
+          "Vitest",
+          "Playwright",
+          "Vercel"
+        ],
+        "image": "visionboard.png",
+        "imageAlt": "Portada de Vision Board: titular, plantilla editorial y maqueta de un móvil con el tablero.",
+        "role": "Producto, diseño, frontend, SEO y despliegue.",
+        "period": "Diciembre 2026.",
+        "points": [
+          "Las imágenes se procesan y se guardan en el navegador (IndexedDB) y se les quita el EXIF al exportar.",
+          "Editor sobre canvas y planificador accesible con arrastrar y soltar, también con teclado."
+        ]
+      },
+      {
+        "name": "finanzas",
+        "url": "",
+        "repo": "https://github.com/Estivbi/finanzas",
+        "text": "Herramienta de finanzas personales 100 % local y privada: importa extractos de BBVA, Revolut y Trade Republic, calcula el margen libre mensual, detecta recurrentes y proyecta metas de ahorro con sugerencias explicables.",
+        "tags": [
+          "Rust",
+          "axum",
+          "SQLite",
+          "React",
+          "TypeScript"
+        ],
+        "image": "finanzas.png",
+        "imageAlt": "Tarjeta de finanzas: comando para arrancar el servidor local y sus garantías de privacidad.",
+        "role": "Diseño y desarrollo completos. Licencia MIT.",
+        "period": "Diciembre 2026. Código abierto.",
+        "points": [
+          "Backend en Rust y frontend en React embebido en un único binario que solo escucha en 127.0.0.1.",
+          "Dinero en céntimos enteros, importación sin duplicados y un test automático anti-fuga de datos.",
+          "Desarrollada solo con datos sintéticos."
+        ]
+      },
+      {
+        "name": "Amigo Invisible online",
+        "url": "https://sorteo-amigo-invisible.vercel.app",
+        "repo": "https://github.com/Estivbi/sorteo-amigo-invisible",
+        "text": "Sorteo de amigo invisible gratis y sin registro: cada participante recibe por email a quién le toca, con presupuesto, fecha y un enlace privado para editar su lista de deseos. Los correos no se guardan nunca.",
+        "tags": [
+          "Astro",
+          "TypeScript",
+          "Tailwind",
+          "Resend",
+          "Upstash Redis",
+          "Cloudflare Turnstile",
+          "Vercel"
+        ],
+        "image": "amigo-invisible.png",
+        "imageAlt": "Portada de Amigo invisible online: titular y un regalo con lazo rojo.",
+        "role": "Producto, diseño, frontend, backend y despliegue.",
+        "period": "Diciembre 2026.",
+        "points": [
+          "Protección contra abuso: límites por IP y destinatario con huellas HMAC, Turnstile y validación estricta del formulario.",
+          "Avisos por Telegram solo con números, nunca con nombres ni correos."
         ]
       }
     ],
     "intro": "Son proyectos míos: los diseño, los construyo y los mantengo yo de principio a fin.",
-    "private": "Repositorio privado"
+    "private": "Repositorio privado",
+    "code": "Ver código"
   },
   "contact": {
     "title": "Próxima parada: tu proyecto.",

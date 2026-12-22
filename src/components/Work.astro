@@ -32,17 +32,26 @@ const agents = ['dev_briefing', 'news_intelligence', 'blog_stibios', 'blog_victo
           {p.tags.length > 0 && (
             <ul class="mt-5 flex flex-wrap gap-2">{p.tags.map(t => <li class="chip">{t}</li>)}</ul>
           )}
-          {p.url && (
-            <a href={p.url} target="_blank" rel="noopener" class="mt-6 inline-block underline underline-offset-4 decoration-riel transition-colors hover:decoration-ambar">
-              {d.work.visit} ↗
-            </a>
+          {(p.url || p.repo) && (
+            <p class="mt-6 flex flex-wrap gap-x-6 gap-y-2">
+              {p.url && (
+                <a href={p.url} target="_blank" rel="noopener" class="underline underline-offset-4 decoration-riel transition-colors hover:decoration-ambar">
+                  {d.work.visit} ↗
+                </a>
+              )}
+              {p.repo && (
+                <a href={p.repo} target="_blank" rel="noopener" class="underline underline-offset-4 decoration-riel transition-colors hover:decoration-ambar">
+                  {d.work.code} ↗
+                </a>
+              )}
+            </p>
           )}
         </div>
 
         <div class="frame">
           <div class="bar">
             <span class="station" aria-hidden="true" style="width:9px;height:9px;border-width:1.5px"></span>
-            <span class="url">{p.url ? p.url.replace('https://', '') : d.work.private}</span>
+            <span class="url">{(p.url || p.repo) ? (p.url || p.repo).replace('https://', '') : d.work.private}</span>
           </div>
           <div class="screen">
             {img(p.image) ? (
