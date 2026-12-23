@@ -31,7 +31,7 @@
       "base": "Based",
       "stop": "Next stop",
       "baseValue": "Madrid, Spain",
-      "stopValue": "your project"
+      "stopValue": "your team"
     },
     "mapLabel": "Map of one request, end to end",
     "mapHint": "Tap a station to see what I do there.",
@@ -64,7 +64,7 @@
     ],
     "badge": {
       "label": "Full Stack Line",
-      "back": "Madrid · Full Stack · AI Engineer · next stop: your project"
+      "back": "Madrid · Full Stack · AI Engineer · next stop: your team"
     }
   },
   "stack": {
@@ -425,8 +425,8 @@
     "code": "View code"
   },
   "contact": {
-    "title": "Next stop: your project.",
-    "text": "Tell me what you want to build or fix and we will see where to start.",
+    "title": "Next stop: your team.",
+    "text": "I'm open to new opportunities as a Full Stack Developer or AI Engineer. If you have an opening that fits, write to me.",
     "email": "carolinarb1994@gmail.com",
     "copy": "Copy email",
     "copied": "Copied. Have a good trip.",
@@ -438,20 +438,20 @@
     "rights": "Carolina Rodríguez"
   },
   "help": {
-    "title": "I can help with.",
-    "cta": "Tell me your case",
+    "title": "What I bring to a team.",
+    "cta": "Write to me",
     "items": [
       {
-        "name": "A website or product from scratch",
+        "name": "Product from start to finish",
         "text": "I design it, build it and deploy it: from the interface to the database, on web and mobile."
       },
       {
-        "name": "Modernizing an old system",
+        "name": "Modernizing legacy systems",
         "text": "I refactor legacy code, document the APIs and renew the interface without stopping the business."
       },
       {
-        "name": "Automating with AI",
-        "text": "Agents and automations with LangGraph and LLMs that work on their own and alert you if something fails."
+        "name": "AI and agents in production",
+        "text": "Agents and automations with LangGraph, Gemini and Vertex AI that work on their own and alert you if something fails."
       },
       {
         "name": "Third-party integrations",
