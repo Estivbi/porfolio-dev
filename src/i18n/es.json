@@ -31,7 +31,7 @@
       "base": "Base",
       "stop": "Última parada",
       "baseValue": "Madrid, España",
-      "stopValue": "tu proyecto"
+      "stopValue": "tu equipo"
     },
     "mapLabel": "Mapa de una petición, de punta a punta",
     "mapHint": "Toca una estación para ver qué hago en ella.",
@@ -64,7 +64,7 @@
     ],
     "badge": {
       "label": "Línea Full Stack",
-      "back": "Madrid · Full Stack · AI Engineer · próxima parada: tu proyecto"
+      "back": "Madrid · Full Stack · AI Engineer · próxima parada: tu equipo"
     }
   },
   "stack": {
@@ -425,8 +425,8 @@
     "code": "Ver código"
   },
   "contact": {
-    "title": "Próxima parada: tu proyecto.",
-    "text": "Cuéntame qué quieres construir o arreglar y vemos por dónde empezar.",
+    "title": "Próxima parada: tu equipo.",
+    "text": "Estoy abierta a nuevas oportunidades como Full Stack Developer o AI Engineer. Si tienes una vacante que encaje, escríbeme.",
     "email": "carolinarb1994@gmail.com",
     "copy": "Copiar email",
     "copied": "Copiado. Buen viaje.",
@@ -438,20 +438,20 @@
     "rights": "Carolina Rodríguez"
   },
   "help": {
-    "title": "Puedo ayudarte con.",
-    "cta": "Cuéntame tu caso",
+    "title": "Lo que aporto a un equipo.",
+    "cta": "Escríbeme",
     "items": [
       {
-        "name": "Una web o un producto desde cero",
+        "name": "Producto de principio a fin",
         "text": "Lo diseño, lo construyo y lo despliego: de la interfaz a la base de datos, en web y en móvil."
       },
       {
-        "name": "Modernizar un sistema antiguo",
+        "name": "Modernizar sistemas antiguos",
         "text": "Refactorizo código legacy, documento las APIs y renuevo la interfaz sin parar el negocio."
       },
       {
-        "name": "Automatizar con IA",
-        "text": "Agentes y automatizaciones con LangGraph y LLMs que trabajan solos y avisan si algo falla."
+        "name": "IA y agentes en producción",
+        "text": "Agentes y automatizaciones con LangGraph, Gemini y Vertex AI que trabajan solos y avisan si algo falla."
       },
       {
         "name": "Integraciones con terceros",
