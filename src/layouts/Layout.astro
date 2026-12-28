@@ -22,7 +22,7 @@ const description = Astro.props.description ?? d.meta.description
 const site = Astro.site!
 const url = (l: Lang) => new URL(path(l, route), site).href
 const canonical = url(lang)
-const og = new URL('/og.jpg', site).href
+const og = new URL('/og-v2.jpg', site).href
 
 const jsonLd = {
   '@context': 'https://schema.org',
